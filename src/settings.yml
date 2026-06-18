@@ -6,10 +6,10 @@ static_data: ''
 polling_verb: get
 framework_version: 3.1.1
 serverless_language: ''
-polling_url: https://thisisindexed.com/feed/
+polling_url: https://warandpeas.com/feed/
 polling_headers: ''
 polling_body: ''
-id: 238677
+id: 339339
 custom_fields:
 - keyname: randomise
   field_type: select
@@ -23,7 +23,7 @@ custom_fields:
   name: Plugin by Alister Scott
   field_type: author_bio
   category: productivity,life
-  description: Shows the latest or random post from the Indexed Blog.
-  github_url: https://github.com/alisterscott/trmnl-indexed
-name: Indexed Blog
+  description: Shows the latest or random comic from War and Peas.
+  github_url: https://github.com/alisterscott/trmnl-warandpeas
+name: War and Peas Comics
 refresh_interval: 15

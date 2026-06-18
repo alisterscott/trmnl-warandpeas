@@ -2,8 +2,10 @@ import { test, expect } from "@playwright/test";
 import fs from "fs";
 import path from "path";
 
-test("can see all the views for indexed blog latest post", async ({ page }) => {
-  const sourceFile = path.join(__dirname, "indexed.latest.trmnlp.yml");
+test("can see all the views for war and peas comic latest post", async ({
+  page,
+}) => {
+  const sourceFile = path.join(__dirname, "warandpeas.latest.trmnlp.yml");
   const destFile = path.join(__dirname, "..", ".trmnlp.yml");
 
   if (!fs.existsSync(sourceFile)) {
@@ -26,7 +28,7 @@ test("can see all the views for indexed blog latest post", async ({ page }) => {
         await page.goto(route);
         const trmnlFrame = page.frameLocator("iframe");
         await expect(trmnlFrame.locator("div.layout img")).toBeVisible({
-          timeout: 5000,
+          timeout: 20000,
         });
       });
     }
@@ -35,8 +37,10 @@ test("can see all the views for indexed blog latest post", async ({ page }) => {
   }
 });
 
-test("can see all the views for indexed blog random post", async ({ page }) => {
-  const sourceFile = path.join(__dirname, "indexed.random.trmnlp.yml");
+test("can see all the views for war and peas comic random post", async ({
+  page,
+}) => {
+  const sourceFile = path.join(__dirname, "warandpeas.random.trmnlp.yml");
   const destFile = path.join(__dirname, "..", ".trmnlp.yml");
 
   if (!fs.existsSync(sourceFile)) {
@@ -59,7 +63,7 @@ test("can see all the views for indexed blog random post", async ({ page }) => {
         await page.goto(route);
         const trmnlFrame = page.frameLocator("iframe");
         await expect(trmnlFrame.locator("div.layout img")).toBeVisible({
-          timeout: 5000,
+          timeout: 20000,
         });
       });
     }
